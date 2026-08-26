@@ -1,6 +1,9 @@
 # 💫 About Me:
-Frontend web development projects using React, JavaScript, and modern UI design<br>Beginner-friendly open source projects and frontend web apps<br>Improving React concepts, project structure, and real-world development practices<br>React.js, APIs, Git & GitHub, and basic backend concepts<br>HTML, CSS, JavaScript, React basics, and building frontend projects
-
+Full-stack web development using React, Next.js, Node.js, JavaScript, and TypeScript
+Building real-world web applications with REST APIs, databases, authentication, and modern UI
+Exploring backend development, MongoDB, PostgreSQL, and scalable application architecture
+Interested in AI-powered applications and integrating AI into real-world products
+Continuously improving problem-solving, Git & GitHub, and software development practices
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-bhatia-82766428b) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Abhishe84066135) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhatiaabhishek776@gmail.com) 
